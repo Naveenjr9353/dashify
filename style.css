@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+}
+
+li {
+    list-style: none;
+}
+
+.sidebar {
+    position: fixed;
+    background-color: #f05462;
+    min-height: 100vh;
+    width: 20vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
+.list li {
+    font-size: 25px;
+    padding: 10px 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.list li:hover {
+    background: white;
+    color: #f05462;
+}
+
+.container {
+    position: absolute;
+    width: 80vw;
+    height: 100vh;
+    right: 0;
+    background-color: #f1f1f1;
+}
+
+.container .header {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 80vw;
+    height: 10vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.container .header .navbar {
+    width: 90%;
+    display: flex;
+    align-items: center;
+}
+
+.container .header .navbar .search {
+    flex: 3;
+    display: flex;
+    justify-content: center;
+}
+
+.container .header .navbar .search input {
+    border: none;
+    width: 50%;
+    background-color: #f1f1f1;
+    padding: 10px;
+    outline: none;
+}
+
+.container .header .navbar .search button {
+    width: 35px;
+    height: 35px;
+    padding: 10px;
+    border: none;
+    background: #f05462;
+    color: white;
+    cursor: pointer;
+}
+
+.container .header .navbar .user {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container .header .navbar .user a {
+    text-decoration: none;
+    background-color: #f05462;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+.container .header .navbar .user a:hover {
+    color: #f05462;
+    background-color: white;
+    padding: 3px 8px;
+    border: 2px solid #f05462;
+}
+
+.container .content {
+    position: relative;
+    margin-top: 10vh;
+    min-height: 90vh;
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card1 {
+    flex: 1 1 calc(25% - 20px);
+    min-height: 20vh;
+    padding: 20px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card1 h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.card1 h3 {
+    font-weight: normal;
+    color: gray;
+}
+
+.icon-1 i {
+    font-size: 3rem;
+}
+
+.container .content .content-2
+{
+    position: relative;
+    margin-top: 55px;
+    min-height: 50vh;
+    margin-left: -15px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+.container .content .content-2 .recent-payments
+{
+    min-height: 50vh;
+    flex: 5;
+    background-color: white;
+    margin: 0 25px 25px 25px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.container .content .content-2 .new-students
+{
+    min-height: 50vh;
+    flex: 2;
+    background-color: white;
+    margin: 0 25px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.title
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 10px;
+    border-bottom: 2px solid #999;
+}
+.title a {
+    text-decoration: none;
+    background-color: #f05462;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+.title a:hover {
+    color: #f05462;
+    background-color: white;
+    padding: 3px 8px;
+    border: 2px solid #f05462;
+}
+
+.recent-payments table {
+    width: 100%;
+    border-collapse: collapse;
+    padding: 15px;
+}
+
+.recent-payments th, 
+.recent-payments td {
+    padding: 12px;
+    text-align: left;
+}
+
+.status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+}
+
+.status.paid { background: #d4edda; color: #155724; }
+.status.pending { background: #fff3cd; color: #856404; }
+.status.failed { background: #f8d7da; color: #721c24; }
+
+.new-students table {
+    width: 100%;
+    border-collapse: collapse;
+    padding: 15px;
+}
+
+.new-students th, 
+.new-students td {
+    padding: 12px;
+    text-align: left;
+}
+.new-students td button
+{
+    padding: 5px 15px;
+    background-color: #f05462;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.new-students td button:hover
+{
+    background-color: white;
+    color: #f05462;
+    border: 2px solid #f05462;
+}
